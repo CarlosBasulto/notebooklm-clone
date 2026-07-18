@@ -1,0 +1,89 @@
+{
+  "id": "root",
+  "title": "IA en la Educación",
+  "summary": "Nodo central del mapa mental. Explora las ramas para navegar por los subtemas.",
+  "content": "Este mapa mental resume cómo la inteligencia artificial está transformando los procesos de enseñanza y aprendizaje, desde la generación de contenidos hasta la evaluación automática y la accesibilidad.",
+  "children": [
+    {
+      "id": "generacion-contenidos",
+      "title": "Generación de contenidos",
+      "summary": "Creación automática de material didáctico.",
+      "content": "Los modelos de lenguaje permiten generar programaciones didácticas, unidades de trabajo, exámenes y rúbricas a partir de unos pocos parámetros, reduciendo el tiempo de preparación del profesorado.",
+      "children": [
+        {
+          "id": "programaciones",
+          "title": "Programaciones didácticas",
+          "summary": "Diseño de unidades y resultados de aprendizaje.",
+          "content": "Herramientas de IA ayudan a estructurar resultados de aprendizaje, criterios de evaluación y temporalización alineados con el currículo oficial de cada módulo.",
+          "children": []
+        },
+        {
+          "id": "evaluaciones",
+          "title": "Exámenes y rúbricas",
+          "summary": "Generación de pruebas objetivas y rúbricas de corrección.",
+          "content": "A partir de los contenidos de una unidad, la IA puede proponer baterías de preguntas de distintos niveles cognitivos (Bloom) junto con rúbricas de corrección coherentes.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "personalizacion",
+      "title": "Personalización del aprendizaje",
+      "summary": "Adaptación del ritmo y contenido a cada alumno.",
+      "content": "Los sistemas adaptativos ajustan la dificultad de las actividades según el progreso individual, ofreciendo rutas de aprendizaje distintas dentro de un mismo grupo-clase.",
+      "children": [
+        {
+          "id": "tutores-virtuales",
+          "title": "Tutores virtuales",
+          "summary": "Asistentes conversacionales para resolver dudas.",
+          "content": "Chatbots educativos disponibles 24/7 que responden dudas conceptuales, guían la resolución de ejercicios paso a paso y refuerzan conceptos ya explicados en clase.",
+          "children": []
+        },
+        {
+          "id": "analitica-aprendizaje",
+          "title": "Analítica del aprendizaje",
+          "summary": "Detección temprana de dificultades.",
+          "content": "El análisis de patrones de interacción (tiempos, errores frecuentes, abandono de tareas) permite anticipar dificultades de aprendizaje antes de que se reflejen en las notas.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "accesibilidad",
+      "title": "Accesibilidad e inclusión",
+      "summary": "Eliminar barreras en el acceso al contenido.",
+      "content": "La IA facilita la transcripción automática, la traducción a distintos idiomas y la adaptación de materiales para alumnado con necesidades educativas especiales.",
+      "children": [
+        {
+          "id": "transcripcion",
+          "title": "Transcripción y subtitulado",
+          "summary": "Conversión de voz a texto en tiempo real.",
+          "content": "Las clases pueden transcribirse y subtitularse automáticamente, beneficiando a alumnado con discapacidad auditiva o que necesita repasar el contenido por escrito.",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "integridad-academica",
+      "title": "Integridad académica",
+      "summary": "Retos éticos y de evaluación.",
+      "content": "El uso de IA generativa por parte del alumnado plantea preguntas sobre plagio, autoría y cómo rediseñar las evaluaciones para valorar el proceso y no solo el resultado.",
+      "children": [
+        {
+          "id": "deteccion-ia",
+          "title": "Detección de texto generado",
+          "summary": "Herramientas y sus limitaciones.",
+          "content": "Los detectores de texto generado por IA tienen una fiabilidad limitada, por lo que muchos centros optan por rediseñar tareas (defensas orales, portafolios) en lugar de depender solo de la detección.",
+          "children": []
+        },
+        {
+          "id": "nuevas-evaluaciones",
+          "title": "Rediseño de la evaluación",
+          "summary": "Evaluar proceso, no solo producto final.",
+          "content": "Se potencian formatos como el trabajo en clase supervisado, las defensas orales y los porfolios de evidencias, donde el uso de IA se integra de forma transparente en el proceso.",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

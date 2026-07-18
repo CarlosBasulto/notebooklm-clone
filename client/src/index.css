@@ -1,0 +1,237 @@
+:root {
+  --bg: #0b0f19;
+  --panel-bg: #11172576;
+  --panel-bg-solid: #131a2a;
+  --border: #26304a;
+  --text: #e8ecf7;
+  --text-dim: #93a0c2;
+  --accent: #e0b455;
+  --accent-soft: #e0b45533;
+  --edge-color: #3a4468;
+  --grid-dot: #1c2338;
+
+  --font-display: "Newsreader", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: radial-gradient(circle at 15% 10%, #141d33 0%, var(--bg) 55%);
+  color: var(--text);
+  font-family: var(--font-body);
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.app__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 28px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.app__eyebrow {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.app__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 26px;
+  margin: 0;
+}
+
+.app__hint {
+  color: var(--text-dim);
+  font-size: 13px;
+  max-width: 320px;
+  margin: 0;
+}
+
+.app__body {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+}
+
+.app__canvas {
+  flex: 1;
+  min-width: 0;
+}
+
+.app__status {
+  margin: auto;
+  color: var(--text-dim);
+  font-size: 14px;
+}
+
+.app__status--error {
+  color: #e0895a;
+}
+
+/* --- ReactFlow overrides --- */
+.react-flow {
+  background: transparent;
+}
+
+/* --- Nodo del mapa mental --- */
+.mind-node {
+  position: relative;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--panel-bg-solid);
+  min-width: 160px;
+  max-width: 220px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.mind-node:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.mind-node--root {
+  border-color: var(--accent);
+  background: linear-gradient(135deg, var(--accent-soft), var(--panel-bg-solid));
+  min-width: 190px;
+}
+
+.mind-node--selected {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.mind-node__title {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.mind-node--root .mind-node__title {
+  font-size: 16px;
+}
+
+.mind-node__summary {
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 4px;
+  line-height: 1.35;
+}
+
+.mind-node__toggle {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #1a1200;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mind-node__toggle.is-collapsed {
+  background: var(--text-dim);
+  color: #0b0f19;
+}
+
+/* --- Panel de detalle --- */
+.detail-panel {
+  width: 320px;
+  flex-shrink: 0;
+  border-left: 1px solid var(--border);
+  background: var(--panel-bg-solid);
+  padding: 24px;
+  overflow-y: auto;
+  position: relative;
+}
+
+.detail-panel--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-dim);
+  font-size: 13px;
+  text-align: center;
+}
+
+.detail-panel__close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: var(--text-dim);
+  font-size: 20px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.detail-panel__close:hover {
+  color: var(--text);
+}
+
+.detail-panel__eyebrow {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.detail-panel__title {
+  font-family: var(--font-display);
+  font-size: 22px;
+  margin: 0 0 16px;
+  line-height: 1.25;
+}
+
+.detail-panel__content {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.detail-panel__children {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.detail-panel__children ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  color: var(--text-dim);
+  line-height: 1.8;
+}

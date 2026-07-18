@@ -1,0 +1,20 @@
+{
+  "name": "mindmap-client",
+  "version": "1.0.0",
+  "description": "Cliente React que navega un grafo de nodos al estilo NotebookLM Mind Map",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "reactflow": "^11.11.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}
