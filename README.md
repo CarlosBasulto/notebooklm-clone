@@ -88,3 +88,8 @@ el frontend.
   árbol a partir de un documento/PDF/transcripción.
 - Persistir el grafo en una base de datos en vez de un archivo estático.
 - Añadir búsqueda de nodos y "breadcrumbs" de navegación.
+
+## generado cloude
+
+https://claude.ai/chat/89e61018-4f65-41c4-bb1f-d663c75fb4c8
+
